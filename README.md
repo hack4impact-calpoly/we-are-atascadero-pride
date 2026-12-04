@@ -24,6 +24,12 @@ The We Are Atascadero Pride team consists of Cal Poly students. Over the course 
 - [Jaydon Chen](https://www.linkedin.com/in/jaydon-chen) - Tech Lead
 - [Ashley Navos](https://github.com/manavos) - Tech Lead
 - [Raymond Bautista](https://www.linkedin.com/in/raymondbautista05/) - Developer
+- [Joshua Rashtian](https://www.linkedin.com/in/joshrashtian) - Software Engineer
+- [Harold Huynh](https://www.linkedin.com/in/haroldhuynh) - Developer
+- [Isaac Hey](https://ackvonhuelio.github.io) - Developer
+- [Grace Mills](https://www.linkedin.com/in/grace-mills-316a4231b) - Developer
+- [Bryan Garcia](https://www.linkedin.com/in/bryan-garcia-075025452/) - Developer
+- [Ysidana Angele Catalig](https://www.linkedin.com/in/ycatalig) - Developer
 
 ## Getting Started And Contributing
 
