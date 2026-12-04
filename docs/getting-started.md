@@ -12,7 +12,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 ## Setup for all Developers
 
 1. Clone the project with `git clone https://github.com/hack4impact-calpoly/we-are-atascadero-pride.git` and open the checkout.
-2. **Node.js 24** is the default. If you use nvm, run `nvm install` and `nvm use` from the repository root to pick up the version in `.nvmrc`. The project also supports Node.js 22 from 22.22.1 onward. Run `nvm install 22` to use the latest Node 22 patch.
+2. **Node.js 24** is required. If you use nvm, run `nvm install` and `nvm use` from the repository root to pick up the version in `.nvmrc`. Verify your active version with `node --version`.
 3. Run `npm ci` to install the locked dependencies, then `npm run dev` to start the app at [localhost:3000](http://localhost:3000).
 4. Install IDE Extensions
    - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
@@ -26,7 +26,7 @@ Welcome to the getting started page! Here is all you need to know to get this re
 
 ## Setup for Tech Leads
 
-1. Changes to `dev` and `main` require a pull request and [both Node CI checks](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28694345). [Project tech leads](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28709105) can merge after both checks pass. See the [contributor guide](./contributing.md) for the team's PR workflow.
+1. Changes to `dev` and `main` require a pull request and [the Node 24 CI check](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28694345). [Project tech leads](https://github.com/hack4impact-calpoly/we-are-atascadero-pride/rules/28709105) can merge after that check passes. See the [contributor guide](./contributing.md) for the team's PR workflow.
 2. When a feature needs MongoDB, configure a development database and provide its URI to the team. Developers can copy `.env.example` to `.env.local` and set `MONGO_URI` there. The starter runs without database credentials.
 3. See [template-features.md](./template-features.md) for the starter features and example code.
 
