@@ -5,7 +5,7 @@ Here are all of the steps you should follow whenever contributing to this repo!
 ## Making Changes
 
 1. If you lack Write access to the project repository, fork it and clone your fork. The fork includes `dev` by default. Sync your fork's `dev` branch with the project before starting each feature.
-2. Run `git switch dev` and `git pull --ff-only`. Use Node.js 24 or Node.js 22.22.1 or later in the 22.x series. Run `npm ci` after cloning or when the lockfile changes.
+2. Run `git switch dev` and `git pull --ff-only`. Use Node.js 24. Run `npm ci` after cloning or when the lockfile changes.
 3. Create a feature branch from `dev` with `git switch -c <name-of-branch>`.
 4. Make changes to the code
 5. `npm run lint` to ensure code standards. (running `npm run lint:fix` will fix most of the styling errors)
@@ -28,8 +28,8 @@ Use the command line, VS Code, or GitHub Desktop. Start from your feature branch
 3. (If applicable, provide a screenshot of your work in the comment area)
 4. Link your PR to the corresponding **Issue**
 5. Request a review if you'd like feedback before the PR is merged.
-6. A project tech lead can merge the PR once both GitHub Actions checks pass (`build (22.x)` and `build (24.x)`).
+6. A project tech lead can merge the PR once the `build (24.x)` GitHub Actions check passes.
 
 ## Releasing to Main
 
-When the changes on `dev` are ready to release, open a pull request from `dev` into `main`. A project tech lead can merge it once both checks pass.
+When the changes on `dev` are ready to release, open a pull request from `dev` into `main`. A project tech lead can merge it once the `build (24.x)` check passes.

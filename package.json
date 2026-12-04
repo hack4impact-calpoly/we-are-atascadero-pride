@@ -12,17 +12,24 @@
     "prepare": "husky"
   },
   "engines": {
-    "node": "^22.22.1 || 24.x"
+    "node": "24.x"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24.x",
+      "onFail": "error"
+    }
   },
   "dependencies": {
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.12.2",
     "next": "16.5.0",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^22",
+    "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
