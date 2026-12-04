@@ -13,6 +13,6 @@ See [package.json](../package.json) for the pinned Next.js version. The project 
 9. Two branches, `develop` and `main`, if you select **Include all branches** when creating your repository.
 10. Issue and pull request templates in the `.github` folder.
 11. Pre-commit linting and formatting with Husky and lint-staged.
-12. Continuous integration with GitHub Actions testing Node.js 22 and 24 using `npm ci`, including linting, production builds, and dependency audits for high and critical vulnerabilities.
+12. Continuous integration with GitHub Actions testing Node.js 24 using `npm ci`, including linting, production builds, and dependency audits for high and critical vulnerabilities.
 
 Repository security settings, branch rules, and project secrets must be configured separately for each new project.
