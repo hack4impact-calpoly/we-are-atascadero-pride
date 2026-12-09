@@ -30,6 +30,7 @@ The We Are Atascadero Pride team consists of Cal Poly students. Over the course 
 - [Grace Mills](https://www.linkedin.com/in/grace-mills-316a4231b) - Developer
 - [Bryan Garcia](https://www.linkedin.com/in/bryan-garcia-075025452/) - Developer
 - [Ysidana Angele Catalig](https://www.linkedin.com/in/ycatalig) - Developer
+- [Emi Okumoto](https://www.linkedin.com/in/emiokumoto) - Developer
 
 ## Getting Started And Contributing
 
